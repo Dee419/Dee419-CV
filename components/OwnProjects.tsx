@@ -1,5 +1,5 @@
 import React from "react";
-import {useTranslation} from "next-i18next";
+import {Trans, useTranslation} from "next-i18next";
 
 const OwnProjects: React.FC<{ style?: React.CSSProperties }> = ({ style }) => {
 	const { t } = useTranslation();
@@ -10,7 +10,7 @@ const OwnProjects: React.FC<{ style?: React.CSSProperties }> = ({ style }) => {
 			<ul>
 				<li>
 					<p>
-						<i className="fa fa-cutlery" /> {t("ownProjects.rosproject.title")}
+						<i className="fa fa-cutlery" aria-hidden="true" /> {t("ownProjects.rosproject.title")}
 					</p>
 					<a
 						style={{
@@ -21,10 +21,20 @@ const OwnProjects: React.FC<{ style?: React.CSSProperties }> = ({ style }) => {
 					>
 						{t("ownProjects.rosproject.url")}
 					</a>
+					<p>
+						<Trans
+							i18nKey={"ownProjects.rosproject.extra"}
+							components={[
+								<code key="0" className="font-bold" />,
+								<code key="1" className="font-bold" />,
+								<code key="2" className="font-bold" />,
+							]}
+						/>
+					</p>
 				</li>
 				<li>
 					<p>
-						<i className="fa-brands fa-github" /> {t("ownProjects.codingCat.title")}
+						<i className="fa-brands fa-github" aria-hidden="true" /> {t("ownProjects.codingCat.title")}
 					</p>
 					<a
 						style={{
@@ -45,6 +55,14 @@ const OwnProjects: React.FC<{ style?: React.CSSProperties }> = ({ style }) => {
 					>
 						{t("ownProjects.codingCat.url2")}
 					</a>
+					<p>
+						<Trans
+							i18nKey={"ownProjects.codingCat.extra"}
+							components={[
+								<code key="0" className="font-bold" />,
+							]}
+						/>
+					</p>
 				</li>
 				{/*<li>
 					<p>
@@ -60,7 +78,7 @@ const OwnProjects: React.FC<{ style?: React.CSSProperties }> = ({ style }) => {
 						{t("ownProjects.secondDiscordBot.url")}
 					</a>
 				</li>*/}
-				<li>
+				{/*<li>
 					<p>
 						<i className="fa-brands fa-steam" /> {t("ownProjects.steamWorkshop.title")}
 					</p>
@@ -73,7 +91,7 @@ const OwnProjects: React.FC<{ style?: React.CSSProperties }> = ({ style }) => {
 					>
 						{t("ownProjects.steamWorkshop.url")}
 					</a>
-				</li>
+				</li>*/}
 			</ul>
 		</div>
 	)

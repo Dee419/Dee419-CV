@@ -1,14 +1,13 @@
 import React from "react";
-import { useTranslation, Trans } from "next-i18next"; // Added Trans here
+import { useTranslation, Trans } from "next-i18next";
 
-const CVFunFact: React.FC<{ style?: React.CSSProperties }> = ({ style }) => {
+const CVFunFactFooter: React.FC<{ style?: React.CSSProperties }> = ({ style }) => {
     const { t } = useTranslation();
 
     return (
         <div style={style}>
-            <h3>{t("funFact.title")}</h3>
             <div>
-                <p>
+                <p className="text-sm text-gray-600 dark:text-gray-400 italic">
                     <Trans
                         i18nKey="funFact.description"
                         components={[
@@ -30,4 +29,4 @@ const CVFunFact: React.FC<{ style?: React.CSSProperties }> = ({ style }) => {
     );
 };
 
-export default CVFunFact;
+export default CVFunFactFooter;

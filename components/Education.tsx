@@ -8,7 +8,7 @@ const Education: React.FC<{ style?: React.CSSProperties, detailed?: boolean }> =
 		<div style={style}>
 			<h3>{t("education.title")}</h3>
 			<div style={{marginTop: '0.25em'}}>
-				<i className="fa-solid fa-graduation-cap" style={{ fontSize: '1em', width: '1em', textAlign: 'center' }} />
+				<i className="fa-solid fa-graduation-cap" style={{ fontSize: '1em', width: '1em', textAlign: 'center' }} aria-hidden="true" />
 				<a href="https://www.ucll.be/nl/bachelor/toegepaste-informatica" style={{ marginLeft: '0.5em', display: "inline" }}>
 					{t("education.bachelorDegreeAppliedComputerScience.title")}
 				</a>
@@ -16,11 +16,11 @@ const Education: React.FC<{ style?: React.CSSProperties, detailed?: boolean }> =
 					{t("education.ucll")}
 				</p>
 				<p>
-					{t("education.bachelorDegreeAppliedComputerScience.duration")}
+					{t("education.bachelorDegreeAppliedComputerScience.duration")}{/* | <span className={"font-bold italic"}>{t("education.bachelorDegreeAppliedComputerScience.honors")}</span>*/}
 				</p>
 			</div>
 			<div>
-				<i className="fa-solid fa-graduation-cap" style={{ fontSize: '1em', width: '1em', textAlign: 'center' }} />
+				<i className="fa-solid fa-graduation-cap" style={{ fontSize: '1em', width: '1em', textAlign: 'center' }} aria-hidden="true" />
 				<a href="https://www.ucll.be/nl/programmeren" style={{ marginLeft: '0.5em', display: "inline" }}>
 					{t("education.associateDegreeProgramming.title")}
 				</a>
@@ -28,12 +28,12 @@ const Education: React.FC<{ style?: React.CSSProperties, detailed?: boolean }> =
 					{t("education.ucll")}
 				</p>
 				<p>
-					{t("education.associateDegreeProgramming.duration")} | <i><b>{t("education.associateDegreeProgramming.honors")}</b></i>
+					{t("education.associateDegreeProgramming.duration")} | <span className="font-bold italic">{t("education.associateDegreeProgramming.honors")}</span>
 				</p>
 			</div>
 			{detailed && (<>
 				<div style={{marginTop: '0.25em'}}>
-					<i className="fa-solid fa-school" style={{ fontSize: '1em', width: '1em', textAlign: 'center' }} />
+					<i className="fa-solid fa-school" style={{ fontSize: '1em', width: '1em', textAlign: 'center' }} aria-hidden="true" />
 					<a href="https://www.deringleuven.be/7de-jaar-bwv" style={{ marginLeft: '0.5em', display: "inline" }}>
 						{t("education.seventhYearSchool.title")}
 					</a>
@@ -45,7 +45,7 @@ const Education: React.FC<{ style?: React.CSSProperties, detailed?: boolean }> =
 					</p>
 				</div>
 				<div>
-					<i className="fa-solid fa-school" style={{ fontSize: '1em', width: '1em', textAlign: 'center' }} />
+					<i className="fa-solid fa-school" style={{ fontSize: '1em', width: '1em', textAlign: 'center' }} aria-hidden="true" />
 					<a href="https://www.katervuren.be/" style={{ marginLeft: '0.5em', display: "inline" }}>
 						{t("education.middelbareSchool.title")}
 					</a>

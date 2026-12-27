@@ -6,12 +6,13 @@ const ContactDetails: React.FC<{ style?: React.CSSProperties }> = ({ style }) =>
 
 	return (
 		<div style={style}>
-			<h3>Contact Details</h3>
+			<h3>{t("contactDetails.title")}</h3>
 			<div>
 				<div>
 					<i
 						className="fa-solid fa-envelope"
 						style={{ fontSize: '1em', width: '1em', textAlign: 'center' }}
+						aria-hidden="true"
 					/>
 					<a href={`mailto:${t("contactDetails.email")}`} style={{marginLeft: '0.5em', display: "inline"}}>
 						{t("contactDetails.email")}
@@ -21,6 +22,7 @@ const ContactDetails: React.FC<{ style?: React.CSSProperties }> = ({ style }) =>
 					<i
 						className="fa-solid fa-phone"
 						style={{ fontSize: '1em', width: '1em', textAlign: 'center' }}
+						aria-hidden="true"
 					/>
 					<p style={{marginLeft: '0.5em', display: "inline"}}>{t("contactDetails.phone")}</p>
 				</div>
@@ -28,6 +30,7 @@ const ContactDetails: React.FC<{ style?: React.CSSProperties }> = ({ style }) =>
 					<i
 						className="fa-solid fa-home"
 						style={{ fontSize: '1em', width: '1em', textAlign: 'center' }}
+						aria-hidden="true"
 					/>
 					<p style={{marginLeft: '0.5em', display: "inline"}}>
 						{t("contactDetails.address")}
@@ -37,6 +40,7 @@ const ContactDetails: React.FC<{ style?: React.CSSProperties }> = ({ style }) =>
 					<i
 						className="fa-brands fa-github"
 						style={{ fontSize: '1em', width: '1em', textAlign: 'center' }}
+						aria-hidden="true"
 					/>
 					<a href={t("contactDetails.gitHub")} style={{marginLeft: '0.5em', display: "inline"}}>
 						{t("contactDetails.gitHub")}
@@ -46,6 +50,7 @@ const ContactDetails: React.FC<{ style?: React.CSSProperties }> = ({ style }) =>
 					<i
 						className="fa-brands fa-linkedin"
 						style={{ fontSize: '1em', width: '1em', textAlign: 'center' }}
+						aria-hidden="true"
 					/>
 					<a href={t("contactDetails.linkedIn")} style={{marginLeft: '0.5em', display: "inline"}}>
 						{t("contactDetails.linkedIn")}

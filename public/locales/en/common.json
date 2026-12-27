@@ -4,7 +4,7 @@
   },
   "title": {
     "fullName": "Yorick Allie",
-    "subTitle": "Student Applied Computer Science | Full-Stack Developer"
+    "subTitle": "Junior Full-Stack Developer"
   },
   "contactDetails": {
     "title": "Contact Details",
@@ -34,7 +34,8 @@
     },
     "bachelorDegreeAppliedComputerScience": {
       "title": "PBA Applied Computer Science",
-      "duration": "2024 - September 2026"
+      "honors": "With sufficient manner",
+      "duration": "2024 - 2026"
     }
   },
   "languages": {
@@ -60,12 +61,14 @@
     },
     "rosproject": {
       "title": "ROSProject: POS system for restaurants",
-      "url": "https://ros-project.be/"
+      "url": "https://ros-project.be/",
+      "extra": "Built with: <0>Vite</0>, <1>NodeJS</1> and <2>PostgreSQL</2>."
     },
     "codingCat": {
       "title": "Coding Cat: website to learn JS",
       "url1": "https://github.com/Dee419/Coding-Cat/",
-      "url2": "https://coding-cat.azurewebsites.net/"
+      "url2": "https://coding-cat.azurewebsites.net/",
+      "extra": "Built with: <0>NextJS</0>."
     },
     "steamWorkshop": {
       "title": "Steam game mods",
@@ -77,42 +80,58 @@
     "description": "I'm an enthusiastic Applied Computer Science student with a passion for full-stack development. In my free time, I enjoy programming on various projects of my own."
   },
   "workExperience": {
-    "title": "Work experience"
+    "title": "Work experience",
+    "coderdojo": {
+      "description": "Volunteer mentor | <0>CoderDojo Leuven</0> | 2021 - 2024",
+      "url": "https://coderdojobelgium.be/nl/",
+      "extra": "Guided children and teenagers in learning programming and developing their own projects in <0>Scratch</0>.",
+      "scratchUrl": "https://scratch.mit.edu/"
+    },
+    "internship": {
+      "description": "Internship Junior Full-Stack Developer | <0>Strouwi</0> | 2024 (3 months)",
+      "url": "https://www.strouwi.be/",
+      "extra": "Worked on admin pages and several other tasks. Used <0>Vue</0>, <1>Vuetify</1>, <2>Spring Boot</2> and <3>MongoDB</3>."
+    },
+    "materialise": {
+      "description": "Software Development Engineer (Student job) | <0>Materialise</0> | August 2026 to October 2026",
+      "url": "https://www.materialise.com/en",
+      "extra": "Worked on internal AI documentation generation and data audit and cleanup tools, using <0>Python</0>, <1>GitHub Copilot</1>, <2>boto3</2> and <3>AWS</3>."
+    }
   },
   "skills": {
     "title": "Skills",
-    "strong": {
-      "title": "Strong",
+    "frontend": {
+      "title": "Frontend",
       "items": [
-        "Java",
-        "C#",
+        "React",
+        "NextJS",
+        "Vite",
+        "TypeScript",
         "JavaScript",
-        "Typescript",
-        "React/NextJS",
-        "HTML/CSS",
-        "SQL",
-        "MySQL",
-        "Git",
-        "Agile/Scrum"
+        "HTML5/CSS3",
+        "TailwindCSS",
+        "Vue",
+        "Vuetify"
       ]
     },
-    "advanced": {
-      "title": "Advanced",
+    "backend": {
+      "title": "Backend",
       "items": [
+        "Java (Spring Boot)",
+        "C# (.NET)",
         "Python",
-        "PostgreSQL",
-        "MongoDB",
-        "Vue/Vite",
-        "Devops (Azure, CI/CD)",
-        "Computer Networking (Cisco)"
+        "SQL (MySQL, PostgreSQL, SQLite)",
+        "MongoDB"
       ]
     },
-    "basic": {
-      "title": "Familiar with",
+    "cloud": {
+      "title": "Cloud & Tools",
       "items": [
-        "Lua",
-        "C",
-        "C++"
+        "AWS",
+        "Azure",
+        "Git",
+        "Docker",
+        "Agile/Scrum"
       ]
     },
     "noSkills": "No skills found"

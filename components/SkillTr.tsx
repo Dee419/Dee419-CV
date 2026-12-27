@@ -18,6 +18,7 @@ const SkillTr: React.FC<{ name: string, rating: number }> = ({ name, rating }) =
 										? "fa-solid fa-star-half-stroke"
 										: "fa-regular fa-star"
 							}
+							aria-hidden="true"
 						/>
 					);
 				})}

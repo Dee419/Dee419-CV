@@ -1,26 +1,41 @@
 {
+  "document": {
+    "name": "CV_Yorick_Allie"
+  },
   "title": {
-    "subTitle": "Student Toegepaste Informatica | Full-Stack Developer"
+    "fullName": "Yorick Allie",
+    "subTitle": "Junior Full-Stack Softwareontwikkelaar"
   },
   "contactDetails": {
-    "title": "Contact Details",
-    "address": "Moorsel, Tervuren, Vlaams-Brabant, België"
+    "title": "Contactgegevens",
+    "email": "yorickallie@hotmail.com",
+    "phone": "(+32) 468 13 32 25",
+    "address": "Moorsel, Tervuren, Vlaams-Brabant, België",
+    "gitHub": "https://github.com/Dee419",
+    "linkedIn": "https://www.linkedin.com/in/yorick-allie"
   },
   "education": {
     "title": "Onderwijs",
     "middelbareSchool": {
-      "title": "Middelbare school (Latijn-Moderne Talen)"
+      "title": "Middelbare school (Latijn-Moderne Talen)",
+      "description": "GO! Atheneum KA Tervuren",
+      "duration": "2012 - 2018"
     },
     "seventhYearSchool": {
-      "title": "Middelbare school (Zevende jaar)"
+      "title": "Middelbare school (Zevende jaar)",
+      "description": "GO! De Ring",
+      "duration": "2021 - 2022"
     },
     "ucll": "UC Leuven Limburg",
     "associateDegreeProgramming": {
       "title": "Graduaat Programmeren",
-      "honors": "Met grote onderscheiding"
+      "honors": "Met grote onderscheiding",
+      "duration": "2022 - 2024"
     },
     "bachelorDegreeAppliedComputerScience": {
-      "title": "Professionele Bachelor Toegepaste Informatica"
+      "title": "Professionele Bachelor Toegepaste Informatica",
+      "honors": "Op voldoende wijze",
+      "duration": "2024 - 2026"
     }
   },
   "languages": {
@@ -40,11 +55,24 @@
   },
   "ownProjects": {
     "title": "Eigen projecten",
-    "codingCat": {
-      "title": "Coding Cat: interactief platform om JS te leren"
+    "secondDiscordBot": {
+      "title": "Tweede Discord Bot",
+      "url": "https://github.com/Dee419/Second-Discord-Bot/"
     },
     "rosproject": {
-      "title": "ROSProject: POS-systeem voor restaurants"
+      "title": "ROSProject: POS-systeem voor restaurants",
+      "url": "https://ros-project.be/",
+      "extra": "Gebouwd met: <0>Vite</0>, <1>NodeJS</1> en <2>PostgreSQL</2>."
+    },
+    "codingCat": {
+      "title": "Coding Cat: platform om JS te leren",
+      "url1": "https://github.com/Dee419/Coding-Cat/",
+      "url2": "https://coding-cat.azurewebsites.net/",
+      "extra": "Gebouwd met: <0>NextJS</0>."
+    },
+    "steamWorkshop": {
+      "title": "Steam game-mods",
+      "url": "https://steamcommunity.com/id/DeesID/myworkshopfiles/"
     }
   },
   "aboutMe": {
@@ -53,23 +81,63 @@
   },
   "workExperience": {
     "title": "Werkervaring",
-    "coderdojo": "3 jaar vrijwilliger begeleider bij <1>Coderdojo Leuven</1>",
-    "internship": "3 maanden stagiair bij <1>Strouwi</1> in 2024"
-  },
-  "skills": {
-    "title": "Skills",
-    "strong": {
-      "title": "Sterk"
+    "coderdojo": {
+      "description": "Vrijwillig mentor | <0>CoderDojo Leuven</0> | 2021 - 2024",
+      "url": "https://coderdojobelgium.be/nl/",
+      "extra": "Begeleidde kinderen en jongeren bij het leren programmeren en het ontwikkelen van hun eigen projecten in <0>Scratch</0>.",
+      "scratchUrl": "https://scratch.mit.edu/"
     },
-    "advanced": {
-      "title": "Gevorderd"
+    "internship": {
+      "description": "Stage Junior Full-Stack Developer | <0>Strouwi</0> | 2024 (3 maanden)",
+      "url": "https://www.strouwi.be/",
+      "extra": "Ontwikkelde en optimaliseerde admin-dashboards met <0>Vue</0> en <1>Vuetify</1> gekoppeld aan een <2>Spring Boot</2>/<3>MongoDB</3> backend."
     },
-    "basic": {
-      "title": "Bekend met"
+    "materialise": {
+      "description": "Software Development Engineer (Studentenjob) | <0>Materialise</0> | augustus 2026 tot oktober 2026",
+      "url": "https://www.materialise.com/en",
+      "extra": "Ontwierp en implementeerde interne AI-gestuurde documentatietools en geautomatiseerde data-audit scripts met <0>Python</0>, <1>boto3</1> en <2>AWS</2>."
     }
   },
+  "skills": {
+    "title": "Vaardigheden",
+    "frontend": {
+      "title": "Frontend",
+      "items": [
+        "React",
+        "NextJS",
+        "Vite",
+        "TypeScript",
+        "JavaScript",
+        "HTML5/CSS3",
+        "TailwindCSS",
+        "Vue",
+        "Vuetify"
+      ]
+    },
+    "backend": {
+      "title": "Backend",
+      "items": [
+        "Java (Spring Boot)",
+        "C# (.NET)",
+        "Python",
+        "SQL (MySQL, PostgreSQL, SQLite)",
+        "MongoDB"
+      ]
+    },
+    "cloud": {
+      "title": "Cloud & Tools",
+      "items": [
+        "AWS",
+        "Azure",
+        "Git",
+        "Docker",
+        "Agile/Scrum"
+      ]
+    },
+    "noSkills": "Geen vaardigheden gevonden"
+  },
   "funFact": {
-    "title": "Fun Fact!",
-    "description": "Dit CV is gemaakt met <0>NextJS</0>, <1>React</1>, <2>TailwindCSS</2> en <3>i18next</3>. Je kan de source code op mijn <4>GitHub</4> vinden!"
+    "title": "Leuk feitje!",
+    "description": "Dit CV is gemaakt met <0>NextJS</0>, <1>React</1>, <2>TailwindCSS</2> en <3>i18next</3>. Je vindt de broncode op mijn <4>GitHub</4>!"
   }
 }
